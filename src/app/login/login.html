@@ -1,0 +1,16 @@
+<h2> Login Page </h2>
+
+
+<label> Username:</label>
+<input type="text" [(ngModel)]="username"/>
+
+<br /><br />
+
+<label>Password:</label>
+<input type="Password" [(ngModel)]="password"/>
+
+<br /><br />
+
+<button (click)="login()">Login</button>
+
+<p>Entered Username: {{ username }}</p>
